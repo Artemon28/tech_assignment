@@ -1,0 +1,8 @@
+# Pin majors so a trainee VM built in month 6 behaves like one built in month 1.
+playwright==1.49.1
+pytest==8.3.4
+pytest-playwright==0.6.2
+pytest-html==4.1.1
+pytest-rerunfailures==15.0
+pytest-xdist==3.6.1
+python-dotenv==1.0.1
